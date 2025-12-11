@@ -88,7 +88,7 @@ export const projects: Project[] = [
     {
         slug: "app-notation-livre",
         title: "Application de notation de livres",
-        description: "Développement et mise en place du backend de l&apos;application avec une attention particulière à la sécurité des données.",
+        description: "Développement et mise en place du backend de l'application avec une attention particulière à la sécurité des données.",
         technologies: ["javascript", "nodejs", "mongodb"],
         projectObjective: "Concevoir les API permettant d&apos;interagir avec la base de données pour effectuer des opérations CRUD (création, modification, suppression, consultation) sur les livres et gérer les notes des utilisateurs, tout en garantissant un haut niveau de sécurité.",
         completedProjects: `

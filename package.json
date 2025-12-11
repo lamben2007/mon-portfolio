@@ -1,6 +1,6 @@
 {
   "name": "mon-portfolio",
-  "version": "Version du 04/12/2025",
+  "version": "Version du 11/12/2025",
   "private": true,
   "scripts": {
     "dev": "next dev",

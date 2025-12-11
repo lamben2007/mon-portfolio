@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
 
         <Header />
 
-        <main className="min-h-screen p-8 pt-18">{children}</main>
+        <main className="min-h-screen p-8 pt-24  md:pt-18">{children}</main>
 
         <Footer />
 

@@ -58,6 +58,10 @@ body {
   margin: 20px 0 20px 0;
 }
 
+.text-shadow {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.29);
+}
+
 @keyframes floatShape {
   0% {
     transform: translate(0px, 0px) rotate(0deg);
@@ -74,13 +78,9 @@ body {
   animation: floatShape 6s ease-in-out infinite;
 }
 
-
-
 .custom-drop-shadow {
-  filter: drop-shadow(5px 5px 3px rgba(0,0,0,0.3));
+  filter: drop-shadow(5px 5px 3px rgba(0, 0, 0, 0.3));
 }
-
-
 
 /* Desktop / tablette*/
 @media (min-width: 768px) {
