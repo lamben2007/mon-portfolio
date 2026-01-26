@@ -12,31 +12,31 @@ export type Project = {
 
 export const projects: Project[] = [
 
-    // {
-    //     slug: "app-shoply",
-    //     title: "Shoply – Démo E-commerce (En développement)",
-    //     description: "Shoply est un mini site e-commerce fictif, développé comme projet personnel pour illustrer mes compétences en développement web.",
-    //     technologies: ["typescript", "nextjs", "scss", "tailwindcss"],
-    //     projectObjective: `
-    //     Créer un mini e-commerce **fullstack**, professionnel, documenté et déployé, afin de démontrer la maîtrise d’une stack moderne :
-    //         * Next.js (App Router)
-    //         * Prisma v7
-    //         * PostgreSQL hébergée sur Supabase
-    //         * Gestion d’état client avec Zustand
-    //         * Déploiement Vercel
-    //     `,
-    //     completedProjects: `
-    //     - Page d'accueil
-    //     - Catalogue produits
-    //     - Page produit
-    //     - Panier
-    //     - Checkout
-    //     - Gestion de l'authentification
-    //     `,
-    //     previews: [],
-    //     github: "https://github.com/lamben2007/shoply"
-    // },
-
+    {
+        slug: "app-shoply",
+        title: "Shoply – Démo E-commerce (En développement)",
+        description: "Shoply est un mini site e-commerce fictif, développé comme projet personnel pour illustrer mes compétences en développement web.",
+        technologies: ["typescript", "nextjs", "scss", "tailwindcss"],
+        projectObjective: `
+        Créer un mini e-commerce **fullstack**, professionnel, documenté et déployé, afin de démontrer la maîtrise d’une stack moderne :
+            * Next.js (App Router)
+            * Prisma v7
+            * PostgreSQL hébergée sur Supabase
+            * Gestion d’état client avec Zustand
+            * Déploiement Vercel
+        `,
+        completedProjects: `
+        - Page d'accueil
+        - Catalogue produits
+        - Page produit
+        - Panier
+        - Checkout
+        - Gestion de l'authentification
+        `,
+        previews: ["/images/shoply1.webp", "/images/shoply2.webp", "/images/shoply3.webp", "/images/shoply4.webp"],
+        url: "https://shoply-bla.vercel.app/",
+        github: "https://github.com/lamben2007/shoply"
+    },
 
     {
         slug: "app-monportfolio2",
